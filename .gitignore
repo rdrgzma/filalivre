@@ -1,0 +1,6 @@
+/vendor/
+/database.sqlite
+/.idea/
+/.vscode/
+*.log
+.env
