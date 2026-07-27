@@ -1,0 +1,7 @@
+{
+    "name": "filalivre/backend",
+    "description": "PoC FilaLivre - Gestão de filas para lavanderia",
+    "require": {
+        "php-mqtt/client": "^1.8"
+    }
+}
